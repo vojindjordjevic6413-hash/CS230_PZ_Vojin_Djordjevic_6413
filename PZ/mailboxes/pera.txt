@@ -1,0 +1,2 @@
+[2026-06-28 20:52:03] [IZNAJMLJENO] Vozilo Audi A4 je iznajmio/la pera | PROCITANO: da
+[2026-06-28 20:53:50] [VRACENO] Vozilo Audi A4 je sada DOSTUPNO! | PROCITANO: ne

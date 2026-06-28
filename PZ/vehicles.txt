@@ -1,0 +1,4 @@
+Audi A4:True
+BMW X5:True
+Golf 6:False
+Fiat 500:True
